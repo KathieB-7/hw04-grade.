@@ -24,3 +24,11 @@ Score: 0
 Grade: F
 Result: not passed
 PS C:\Users\user\Desktop> 
+
+| Score | Expected Grade | Actual Output |
+|-------|----------------|---------------|
+| 0     | F              | F             |
+| 50    | F              | F             |
+| 51    | E              | E             |
+| 91    | A              | A             |
+| 100   | A              | A             |
